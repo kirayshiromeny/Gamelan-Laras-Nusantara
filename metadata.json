@@ -1,0 +1,6 @@
+{
+  "name": "Laras Nusantara — Studio Gamelan Virtual & Arsip Karawitan",
+  "description": "Website interaktif gamelan Nusantara dengan simulator instrumen perunggu berbasis Web Audio API, panduan notasi lagu daerah, sejarah karawitan, serta perbandingan tangga nada Slendro dan Pelog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
